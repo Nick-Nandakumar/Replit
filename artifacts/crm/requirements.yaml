@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For premium page transitions and interactive animations"
+  "date-fns": "For human-readable date formatting and timeline layouts"
+  "clsx": "For conditional class names"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "lucide-react": "For beautiful crisp icons"
+
+images: []
+
+notes:
+  - "Using provided @workspace/api-client-react hooks for all data fetching"
+  - "App relies on standard Tailwind + Framer Motion for the minimal, crisp look requested"
+  - "Follow-ups are resolved by adding a new Activity on the prospect detail page"
